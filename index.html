@@ -3,576 +3,866 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sumant-Academic Portfolio</title>
+    <meta name="description" content="Dr. Sumant Kumar — Assistant Professor & Course Coordinator (MDSAI), Department of Information Technology, Liwa University, Abu Dhabi. Research in Scientific Machine Learning, PINNs, GNNs, and Computational Mathematics.">
+    <title>Dr. Sumant Kumar | Assistant Professor &amp; Researcher</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation Bar -->
-    <nav class="navbar">
-        <div class="container">
-            <a href="#" class="logo">Sumant Kumar</a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Dr. Sumant Kumar</a>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#publications">Publications</a></li>
+                <li><a href="#teaching">Teaching</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#education">Education</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#teaching">Teaching</a></li>
+                <li><a href="#service">Service</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <button class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </button>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark/light theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
+    <header id="home" class="hero">
+        <div class="container hero-grid">
             <div class="hero-content">
+                <span class="hero-badge">Liwa University &middot; Abu Dhabi, UAE</span>
                 <h1>Dr. Sumant Kumar</h1>
-                <p class="subtitle">Postdoctoral Researcher</p>
-                <p class="description">Sorbonne Center for Artificial Intelligence,<br> Sorbonne University Abu Dhabi, UAE</p>
-                <p class="description">Research Interest: Scientific ML, Computational Mathematics, and Computational Biology</p>
+                <p class="hero-subtitle">Assistant Professor &amp; Course Coordinator (M.Sc. in Data Science &amp; AI)</p>
+                <p class="hero-affiliation">Department of Information Technology, Liwa University</p>
+                <p class="hero-focus">
+                    Working at the intersection of <strong>Scientific Machine Learning</strong>, <strong>Computational Mathematics</strong>, <strong>Multiphysics Simulation</strong>, and <strong>Applied AI</strong>.
+                </p>
                 <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
-                    <a href="#publications" class="btn btn-secondary">View Publications</a>
+                    <a href="#publications" class="btn btn-primary"><i class="fas fa-book-open"></i> Publications</a>
+                    <a href="Sumant_CV.pdf" class="btn btn-outline" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Download CV</a>
+                    <a href="#contact" class="btn btn-ghost">Get in Touch</a>
                 </div>
                 <div class="social-links">
-                    <a href="https://github.com/sumantkrsoni" title="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/sumant-kumar-b61b93313/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://scholar.google.com/citations?user=M5JY2S0AAAAJ&hl=en" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
-                    <a href="https://x.com/Sumant_DIAT" title="Twitter"><i class="fab fa-twitter"></i></a>
-                    <a href="https://orcid.org/0000-0001-6630-0637" title="ORCID"><i class="fab fa-orcid"></i></a>
+                    <a href="https://scholar.google.com/citations?user=M5JY2S0AAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+                    <a href="https://orcid.org/0000-0001-6630-0637" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID"><i class="fab fa-orcid"></i></a>
+                    <a href="https://github.com/sumantkrsoni" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/sumant-kumar-b61b93313/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://x.com/Sumant_DIAT" target="_blank" rel="noopener" title="X (Twitter)" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="mailto:sumant.kumar@lu.ac.ae" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
-            <div class="hero-image">
-                <img src="skpic.png" alt="Sumant-Pic-Missing">
+            <div class="hero-image-wrapper">
+                <div class="hero-image">
+                    <img src="skpic.png" alt="Portrait of Dr. Sumant Kumar">
+                </div>
             </div>
         </div>
-    </section>
+    </header>
 
     <!-- About Section -->
     <section id="about" class="section">
         <div class="container">
             <h2 class="section-title">About Me</h2>
-            <div class="about-content">
+            <div class="about-grid">
                 <div class="about-text">
-                   <p>Hi, I'm Sumant - a research-driven mathematician and computational scientist passionate about applying mathematical models and AI to solve real-world challenges. With 6+ years of experience in scientific machine learning, computational mathematics, and data science, I bridge theoretical knowledge with practical applications for societal impact.</p>
-
-                    <p>Currently, I'm a Postdoctoral Research Fellow at the Sorbonne Center for Artificial Intelligence (Sorbonne University Abu Dhabi), where I lead projects developing physics-informed GNN surrogate models for subsurface flow optimization. My research focuses on creating novel numerical techniques that integrate deep learning with finite element methods to solve complex mathematical models.</p>
-
-                    <p>Beyond research, I enjoy mentoring students, contributing to open-source projects, and exploring opportunities to foster research enthusiasm in the next generation of scientists.</p>
+                    <p>
+                        I am an <strong>Assistant Professor</strong> in the Department of Information Technology at <strong>Liwa University, Abu Dhabi</strong>, where I also serve as <strong>Course Coordinator and Academic Advisor</strong> for the Master of Data Science and Artificial Intelligence (MDSAI) program.
+                    </p>
+                    <p>
+                        I hold a Ph.D. in Applied Mathematics from the Defence Institute of Advanced Technology (DIAT), Pune, where my doctoral research integrated penalty finite element methods with deep learning for multiphysics analysis of convective flow in complex porous media. Prior to joining Liwa University, I worked as an R&amp;D Scientist at <strong>ThinkBio.ai</strong>, completed postdoctoral research at the <strong>Sorbonne Center for Artificial Intelligence (Sorbonne University Abu Dhabi)</strong> under the Chair of TotalEnergies (France), and held research appointments at <strong>IIT Kanpur</strong>, <strong>Banaras Hindu University</strong>, and the <strong>Indian Institute of Science (IISc), Bengaluru</strong>.
+                    </p>
+                    <p>
+                        My research develops physics-informed neural networks (PINNs), graph neural network (GNN) surrogate models, and high-precision numerical methods for fluid dynamics, subsurface modeling, and computational biology. Alongside research, I am deeply committed to graduate and undergraduate teaching, curriculum innovation, and mentoring students in AI and scientific computing.
+                    </p>
+                    <div class="interest-pills">
+                        <span>Scientific Machine Learning</span>
+                        <span>Physics-Informed Neural Networks (PINNs)</span>
+                        <span>Graph Neural Networks</span>
+                        <span>Computational Fluid Dynamics</span>
+                        <span>Numerical Methods &amp; FEM</span>
+                        <span>Applied AI &amp; Data Mining</span>
+                        <span>Computational Biology</span>
+                    </div>
                 </div>
                 <div class="about-stats">
-                    <div class="stat-item">
-                        <h3>15+</h3>
-                        <p>Publications</p>
+                    <div class="stat-card">
+                        <h3>15</h3>
+                        <p>Peer-Reviewed Journal Articles</p>
                     </div>
-                    <div class="stat-item">
-                        <h3>7</h3>
-                        <p>Years Experience</p>
+                    <div class="stat-card">
+                        <h3>7+</h3>
+                        <p>Years in Research &amp; Teaching</p>
                     </div>
-                    <div class="stat-item">
-                        <h3>2</h3>
-                        <p>Research Grants</p>
+                    <div class="stat-card">
+                        <h3>Q1/Q2</h3>
+                        <p>International Journal Impact</p>
                     </div>
-                    <div class="stat-item">
-                        <h3>25+</h3>
-                        <p>Talks & Workshops</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    
-    
-    
-    
-    <!-- Education Section -->
-    <section id="education" class="section bg-light">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-date">2019 - 2024</div>
-                    <div class="timeline-content">
-                        <h3>PhD in Applied Mathematics</h3>
-                        <p class="timeline-org">Defence Institute of Advanced Technology, Pune, India</p>
-                         <p>Specialization: Computational Mathematics, Scientific ML </p>
-                    
-                        <p>Thesis: "Multiphysics Analysis of Convective Flow in Complex Porous Enclosure Based on Penalty-FEM and Deep Learning Approach"</p>
+                    <div class="stat-card">
+                        <h3>8+</h3>
+                        <p>Conferences &amp; Invited Talks</p>
                     </div>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2014 - 2016</div>
-                    <div class="timeline-content">
-                        <h3>MSc in Mathematics</h3>
-                        <p class="timeline-org">Central University of South Bihar, Gaya Campus, India</p>
-                    </div>
-                </div>
-                   <div class="timeline-item">
-                       <div class="timeline-date">2011 - 2014</div>
-                       <div class="timeline-content">
-                           <h3>BSc in Mathematics</h3>
-                           <p class="timeline-org">St Xaviers College, Ranchi, India</p>
-                       </div>
-                   </div>
-                <!-- Add more education items -->
             </div>
         </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section">
+    <!-- Publications Section -->
+    <section id="publications" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Experience</h2>
-            <div class="experience-list">
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <h3>Postdoctoral Research Fellow</h3>
-                        <span class="exp-date">2024 - Present</span>
+            <h2 class="section-title">Publications &amp; Talks</h2>
+            <div class="filter-bar" role="tablist" aria-label="Filter publications">
+                <button class="filter-btn active" data-filter="all">All (23)</button>
+                <button class="filter-btn" data-filter="journal">Journal Articles (15)</button>
+                <button class="filter-btn" data-filter="conference">Conferences &amp; Invited Talks (8)</button>
+            </div>
+
+            <div class="publications-list" id="publications-list">
+                <!-- 2025 Journal Articles -->
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2025</span>
+                        <span class="pub-badge badge-q1">Q1</span>
                     </div>
-                    <p class="exp-org">Sorbonne Center for Artificial Intelligence, Sorbonne University Abu Dhabi, UAE</p>
-                    <ul class="exp-details">
-                        <li>Leading research on project titled "reservoir surrogate modeling using Physical-Informed Neutral Networks (PINNS), and Graph Neural Networks (GNN)."</li>
-                       <!--  <li>Developing open-source tools for AI fairness assessment</li> -->
-                        <!-- <li>Supervising PhD students in their research projects</li>  -->
-                    </ul>
-                </div>
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <h3>Senior Research Fellow</h3>
-                        <span class="exp-date">Sep - Nov 2024</span>
+                    <div class="pub-body">
+                        <h3>Fractional nanofluid flow dynamics of thermal transport and entropy generation in a wavy porous enclosure containing a hot circular cylinder</h3>
+                        <p class="pub-authors">D. Parmar, B. V. Rathish Kumar, S. V. S. S. N. V. G. Krishna Murthy, K. Vafai, K. Khanafer, and <strong>S. Kumar</strong></p>
+                        <p class="pub-venue">Physics of Fluids, Vol. 37, Article 037164, 2025</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1063/5.0255831" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1063/5.0255831</a>
+                        </div>
                     </div>
-                    <p class="exp-org">Indian Institute of Technology Kanpur, India</p>
-                    <ul class="exp-details">
-                        <li>Lead the research on project titled "INFLUENCE OF MORPHOLOGY, RHEOLOGY AND BIFURCATIONS ON PULSATILE HEMODYNAMICS IN CLINICALLY OBSERVED MULTIPLY AFFLICTED HUMAN ABDOMINAL AORTIC ARTERIAL NETWORKS USING NON-INVASIVE CTIMR IMAGING..." </li>
-                    </ul>
-                </div>
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <h3>Junior Research Fellow</h3>
-                        <span class="exp-date">Sep-Jan 2019</span>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2025</span>
+                        <span class="pub-badge badge-q1">Q1</span>
                     </div>
-                    <p class="exp-org">Banaras Hindu University, Varanasi</p>
-                    <ul class="exp-details">
-                        <li>Lead research on project title "EFFECT OF ENVIRONMENTAL HETEROGENEITY ON PLANKTON BIODIVERSITY"</li>
-                         <!--   <li>Supervising 3 PhD students in their research projects</li> -->
-                    </ul>
-                </div>
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <h3>Project Assistant </h3>
-                        <span class="exp-date">2024 - Present</span>
+                    <div class="pub-body">
+                        <h3>Numerical simulation of fractional order double diffusive convective nanofluid flow in a wavy porous enclosure</h3>
+                        <p class="pub-authors">D. Parmar, B. V. Rathish Kumar, S. V. S. S. N. V. G. Krishna Murthy, and <strong>S. Kumar</strong></p>
+                        <p class="pub-venue">International Journal of Heat and Fluid Flow, Vol. 112, Article 109749, 2025</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1016/j.ijheatfluidflow.2025.109749" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1016/j.ijheatfluidflow.2025.109749</a>
+                        </div>
                     </div>
-                    <p class="exp-org">Indian Institute of Science, Bangalore</p>
-                    <ul class="exp-details">
-                        <li>Worked as a project assistant on the interdesciplinary research topic of cancel cells modeling.</li>
-                    </ul>
-                </div>
-                <!-- Add more experience items -->
+                </article>
+
+                <!-- 2024 Journal Articles -->
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2024</span>
+                        <span class="pub-badge badge-q1">Q1</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>ANN based deep collocation method for natural convection in porous media</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, and B. V. Rathish Kumar</p>
+                        <p class="pub-venue">Neural Computing and Applications, Vol. 36, pp. 6067–6083, 2024</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1007/s00521-023-09385-0" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1007/s00521-023-09385-0</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2024</span>
+                        <span class="pub-badge badge-q1">Q1</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Thermo-magnetic radiative flow in porous enclosure with deep-learning parameter estimation</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, B. V. Rathish Kumar, and D. Parmar</p>
+                        <p class="pub-venue">International Journal of Mechanical Sciences, Vol. 276, Article 109366, 2024</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1016/j.ijmecsci.2024.109366" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1016/j.ijmecsci.2024.109366</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2024</span>
+                        <span class="pub-badge badge-q2">Q2</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Multi-physics study on double-diffusion convective flow in an inverted T-shaped porous enclosure: ANN-based parametric estimation</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, B. V. Rathish Kumar, and D. Parmar</p>
+                        <p class="pub-venue">Physics Letters A, Vol. 518, Article 129681, 2024</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1016/j.physleta.2024.129681" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1016/j.physleta.2024.129681</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2024</span>
+                        <span class="pub-badge badge-q1">Q1</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Entropy generation for thermo-magnetic fractional order convective flow in complex porous enclosures: A numerical study</h3>
+                        <p class="pub-authors">D. Parmar, S. V. S. S. N. V. G. Krishna Murthy, B. V. Rathish Kumar, and <strong>S. Kumar</strong></p>
+                        <p class="pub-venue">International Journal of Numerical Methods for Heat and Fluid Flow, Vol. 34, No. 2, pp. 1087–1116, 2024</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1108/HFF-08-2023-0459" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1108/HFF-08-2023-0459</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2024</span>
+                        <span class="pub-badge badge-q2">Q2</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Mathematical modeling of convective heat transfer enhancement using circular cylinders in an inverted T-shaped porous enclosure</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, B. V. Rathish Kumar, and D. Parmar</p>
+                        <p class="pub-venue">Journal of Applied Mathematics and Mechanics (ZAMM), Vol. 104, Issue 11, 2024</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1002/zamm.202300281" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1002/zamm.202300281</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2024</span>
+                        <span class="pub-badge badge-q2">Q2</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Computational study of aspect ratio and undulation effect on natural convection in an inverted T-shaped porous enclosure</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, and B. V. Rathish Kumar</p>
+                        <p class="pub-venue">Numerical Heat Transfer: Part A, 2024</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1080/10407782.2024.2343031" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1080/10407782.2024.2343031</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2024</span>
+                        <span class="pub-badge badge-q3">Q3</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>A deep learning-based numerical approach for the natural convection inside a porous media</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, B. V. Rathish Kumar, and S. V. S. S. N. V. G. Krishna Murthy</p>
+                        <p class="pub-venue">International Journal of Advances in Engineering Sciences and Applied Mathematics, Vol. 16, pp. 233–243, 2024</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1007/s12572-023-00365-0" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1007/s12572-023-00365-0</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2024</span>
+                        <span class="pub-badge badge-q3">Q3</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Convective heat transfer enhancement in an inverted T-shaped porous enclosure through vertical varying circular cylinder</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, B. V. Rathish Kumar, S. V. S. S. N. V. G. Krishna Murthy, and D. Parmar</p>
+                        <p class="pub-venue">Numerical Heat Transfer: Part B, Vol. 85, pp. 1236–1253, 2024</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1080/10407790.2023.2262747" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1080/10407790.2023.2262747</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2023 Journal Articles -->
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-badge badge-q1">Q1</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Numerical simulation of entropy generation in thermo-magnetic convection in an inverted T-shaped porous enclosure under thermal radiation</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, B. V. Rathish Kumar, and D. Parmar</p>
+                        <p class="pub-venue">International Journal of Numerical Methods for Heat and Fluid Flow, Vol. 34, No. 2, pp. 901–947, 2023</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1108/HFF-07-2023-0440" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1108/HFF-07-2023-0440</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-badge badge-q1">Q1</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Numerical study of entropy generation in magneto-convective flow of nanofluid in porous enclosure using fractional order non-Darcian model</h3>
+                        <p class="pub-authors">D. Parmar, B. V. Rathish Kumar, S. V. S. S. N. V. G. Krishna Murthy, and <strong>S. Kumar</strong></p>
+                        <p class="pub-venue">Physics of Fluids, Vol. 35, Article 097142, 2023</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1063/5.0169204" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1063/5.0169204</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-badge badge-q2">Q2</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Double diffusive convective flow study of a hybrid nanofluid in an inverted T-shaped porous enclosure under the influence of Soret and Dufour parameters</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, B. V. Rathish Kumar, and S. V. S. S. N. V. G. Krishna Murthy</p>
+                        <p class="pub-venue">ASME Journal of Heat and Mass Transfer, Vol. 145, No. 10, Article 102501, 2023</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1115/1.4062854" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1115/1.4062854</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-badge badge-q2">Q2</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Double-diffusive convective flow of hybrid nanofluid in an inverted T-shaped porous enclosure — A numerical study</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, B. V. Rathish Kumar, S. V. S. S. N. V. G. Krishna Murthy, and D. Parmar</p>
+                        <p class="pub-venue">Numerical Heat Transfer: Part A, Vol. 85, No. 9, pp. 1–25, 2023</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1080/10407782.2023.2205181" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1080/10407782.2023.2205181</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="journal">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-badge badge-q3">Q3</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Thermo-fluidic convective flow study of hybrid nanofluid in an inverted T-shaped porous enclosure under uniformly acting magnetic field</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, B. V. Rathish Kumar, S. V. S. S. N. V. G. Krishna Murthy, and D. Parmar</p>
+                        <p class="pub-venue">Journal of Porous Media, Vol. 26, No. 8, pp. 75–91, 2023</p>
+                        <div class="pub-links">
+                            <a href="https://doi.org/10.1615/JPorMedia.2023046807" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> DOI: 10.1615/JPorMedia.2023046807</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Conferences & Invited Talks -->
+                <article class="pub-card" data-category="conference">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2025</span>
+                        <span class="pub-badge badge-talk">Invited Talk</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Data and Physics-Driven Graph Neural Network Application to Mathematical Models</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong></p>
+                        <p class="pub-venue">International SPARC Workshop on Computational and AI-driven Multiphysics Simulations in Porous Media (CAIMS-Poro-2025), DIAT, Pune, India, June 16–20, 2025</p>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="conference">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-badge badge-conf">Conference</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Deep Learning Based Parametric Estimation in Double-Diffusive Convective Flow</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, and B. V. Rathish Kumar</p>
+                        <p class="pub-venue">6th International Conference on Frontiers in Industrial and Applied Mathematics (FIAM-2023), BITS Pilani, Dubai, UAE, Dec. 2023</p>
+                        <div class="pub-links">
+                            <a href="https://link.springer.com/chapter/10.1007/978-981-96-2579-6_10" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Springer Chapter</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="conference">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-badge badge-conf">Conference</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>DL/FNN parameter estimation from penalty finite element flow field and heat analysis of thermo-magnetic natural convection with entropy generation</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, and B. V. Rathish Kumar</p>
+                        <p class="pub-venue">International Conference on Recent Advances in Fluid Mechanics and Nanoelectronics (ICRAFMN-2023), MIT Bengaluru, July 2023</p>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="conference">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2022</span>
+                        <span class="pub-badge badge-conf">Conference</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>A deep learning-based numerical approach for natural convection inside porous media</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, and B. V. Rathish Kumar</p>
+                        <p class="pub-venue">67th Indian Society of Theoretical and Applied Mechanics (ISTAM), IIT Mandi, Dec. 2022</p>
+                        <div class="pub-links">
+                            <a href="https://link.springer.com/article/10.1007/s12572-024-00378-3" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Paper</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="conference">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2022</span>
+                        <span class="pub-badge badge-conf">Poster</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Deep learning-based numerical technique for various simple and complex mathematical models</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, and B. V. Rathish Kumar</p>
+                        <p class="pub-venue">Indian Women Mathematics Annual Conference (IWM 2022–23), IISER Pune, Dec. 2022</p>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="conference">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2022</span>
+                        <span class="pub-badge badge-conf">Conference</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Influence of circular cold object on the convective flow of hybrid nanofluid in an inverted T-shaped porous enclosure</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, and B. V. Rathish Kumar</p>
+                        <p class="pub-venue">International Conference on Recent Advances in Mathematical Fluid Dynamics (ICRAMFD-2022), MNIT Jaipur, Dec. 2022</p>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="conference">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2022</span>
+                        <span class="pub-badge badge-conf">Conference</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Double-diffusive natural convective study of an inverted T-shaped porous enclosure under the influence of an immersed circular object</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, and B. V. Rathish Kumar</p>
+                        <p class="pub-venue">2nd International Conference on Applied Mathematics and Computational Sciences (ICAMCS 2022), DIT University, Dehradun, Oct. 2022</p>
+                        <div class="pub-links">
+                            <a href="https://printorders.aip.org/proceedings/3087" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Proceedings</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" data-category="conference">
+                    <div class="pub-meta-col">
+                        <span class="pub-year">2022</span>
+                        <span class="pub-badge badge-conf">Conference</span>
+                    </div>
+                    <div class="pub-body">
+                        <h3>Influence of a heated circular object on natural convection flow in an inverted T-shaped porous enclosure</h3>
+                        <p class="pub-authors"><strong>S. Kumar</strong>, S. V. S. S. N. V. G. Krishna Murthy, and B. V. Rathish Kumar</p>
+                        <p class="pub-venue">International Conference on Recent Advances in Fluid Mechanics (ICRAFM-2022), MIT Manipal, Oct. 2022</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-cta">
+                <a href="https://scholar.google.com/citations?user=M5JY2S0AAAAJ&hl=en" target="_blank" rel="noopener" class="btn btn-outline">
+                    <i class="fas fa-graduation-cap"></i> View Full Citation Profile on Google Scholar
+                </a>
             </div>
         </div>
     </section>
 
     <!-- Teaching Section -->
-    <section id="teaching" class="section bg-light">
+    <section id="teaching" class="section">
         <div class="container">
             <h2 class="section-title">Teaching</h2>
-            <div class="teaching-grid">
-                <div class="teaching-card">
-                    <h3>MTH 011: Inroduction to Algorithm</h3>
-                    <p class="teaching-role">Co-Instructor</p>
-                    <p class="teaching-term">Jan- Jun 2025, Sorbonne University Abu Dhabi</p>
-                    <p>Led tutorial and teaching sessions for UG students and held office hours for 28 students.</p>
+
+            <div class="teaching-institution">
+                <div class="inst-header">
+                    <h3>Liwa University, Abu Dhabi, UAE</h3>
+                    <span class="inst-period">Sep. 2026 – Present</span>
                 </div>
-                <div class="teaching-card">
-                    <h3>MTH 008: Descriptive Statistics</h3>
-                    <p class="teaching-role">Instructor</p>
-                    <p class="teaching-term">Jan- Jun 2025, Sorbonne University Abu Dhabi</p>
-                    <p>I have led a complete course of lecture and practical sessions of descriptive statistics and python programming for UG students, and held office hours for 80+ students.</p>
+                <div class="teaching-grid">
+                    <div class="teaching-card">
+                        <span class="course-level level-pg">Postgraduate &middot; MDSAI</span>
+                        <h4>MDSAI513: Mathematics for AI &amp; Machine Learning</h4>
+                        <p class="teaching-term">Fall 2026</p>
+                        <p>Linear algebra, multivariable calculus, optimization, and probability foundations underpinning modern machine learning models.</p>
+                    </div>
+                    <div class="teaching-card">
+                        <span class="course-level level-pg">Postgraduate &middot; MDSAI</span>
+                        <h4>MDSAI516: Introduction to Large Language Models</h4>
+                        <p class="teaching-term">Fall 2026 &amp; Spring 2027</p>
+                        <p>Transformer architectures, attention mechanisms, pre-training, fine-tuning, and applied LLM workflows.</p>
+                    </div>
+                    <div class="teaching-card">
+                        <span class="course-level level-ug">Undergraduate</span>
+                        <h4>CIT470 / CIT471: Data Mining &amp; Fundamentals</h4>
+                        <p class="teaching-term">Fall 2026</p>
+                        <p>Data preprocessing, classification, clustering, association rule mining, and applied analytics labs using Python, WEKA, and KNIME.</p>
+                    </div>
+                    <div class="teaching-card">
+                        <span class="course-level level-pg">Postgraduate &middot; MDSAI</span>
+                        <h4>MDSAI514: Advanced Probability &amp; Statistics</h4>
+                        <p class="teaching-term">Spring 2027</p>
+                        <p>Statistical inference, stochastic modeling, hypothesis testing, and Bayesian methods for data science.</p>
+                    </div>
+                    <div class="teaching-card">
+                        <span class="course-level level-pg">Postgraduate &middot; MDSAI</span>
+                        <h4>MDSAI515: Feature Engineering &amp; Model Evaluation</h4>
+                        <p class="teaching-term">Spring 2027</p>
+                        <p>Data mining pipelines, feature representation, cross-validation strategies, and rigorous model evaluation.</p>
+                    </div>
+                    <div class="teaching-card">
+                        <span class="course-level level-ug">Undergraduate</span>
+                        <h4>CIT450: Machine Learning &amp; DSAI317: AI Ethics and Policy</h4>
+                        <p class="teaching-term">Spring 2027</p>
+                        <p>Supervised/unsupervised learning foundations alongside responsible AI governance, fairness, and policy frameworks.</p>
+                    </div>
                 </div>
-                <div class="teaching-card">
-                    <h3>CPSC 100: Computer Science (Python Programming) </h3>
-                    <p class="teaching-role">Course Instructor of UG-Level (80+ students)</p>
-                    <p class="teaching-term">June-Dec 2025, Sorbonne University Abu Dhabi</p>
-                    <p>I have taught basic python programming to Ug-students and held office hours for students.</p>
+            </div>
+
+            <div class="teaching-institution">
+                <div class="inst-header">
+                    <h3>Previous Teaching Appointments</h3>
+                    <span class="inst-period">2019 – 2025</span>
                 </div>
-                <div class="teaching-card">
-                    <h3>Data Visualization for Data Scientists</h3>
-                    <p class="teaching-role">Co-Instructor of ADIA-Course (UG-Level)</p>
-                    <p class="teaching-term">June-Dec 2025, Sorbonne University Abu Dhabi</p>
-                    <p>Led discussion sections, developed assignments, and held office hours for 14 students.</p>
+                <div class="teaching-grid two-col">
+                    <div class="teaching-card">
+                        <span class="course-level level-ug">Sorbonne University Abu Dhabi &middot; 2025</span>
+                        <h4>Instructor &amp; Co-Instructor</h4>
+                        <ul class="compact-list">
+                            <li><strong>MTH-008:</strong> Descriptive Statistics &amp; Python (Jan–May 2025) &mdash; <em>Evaluation: 4.6/5.0 (57 students)</em></li>
+                            <li><strong>CPSC-100:</strong> Computer Science / Python Programming (Sep–Dec 2025)</li>
+                            <li><strong>Introduction to Algorithms</strong> &amp; <strong>Python for Data Visualization</strong> (Sep–Dec 2025)</li>
+                        </ul>
+                    </div>
+                    <div class="teaching-card">
+                        <span class="course-level level-pg">DIAT, Pune &middot; 2019 – 2024</span>
+                        <h4>Teaching Assistant (Ph.D. Program)</h4>
+                        <ul class="compact-list">
+                            <li>Engineering Mathematics, Linear Algebra, ODEs &amp; PDEs</li>
+                            <li>Computational Fluid Dynamics (CFD) &amp; Mathematical Modeling</li>
+                            <li>Department Course: Introduction to LaTeX &amp; Python Programming</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="teaching-card">
-                    <h3>Teaching Assistantship</h3>
-                    <p class="teaching-role">Teaching Assistant during PhD program</p>
-                    <p class="teaching-term">Defence Institute of Advanced Technology</p>
-                    <p>Engineering Mathematics, Linear Algebra, PDE, ODE, Mathematical Modeling, Pyhton Programming, Machine Learning, and held office hours for MTech. students.</p>
-                </div>
-                <!-- Add more teaching cards -->
             </div>
         </div>
     </section>
-    
 
-    <!-- Publications Section -->
-    <section id="publications" class="section">
+    <!-- Experience Section -->
+    <section id="experience" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Publications</h2>
-            <div class="filter-buttons">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="journal">Journal Articles</button>
-                <button class="filter-btn" data-filter="conference">Conference Papers</button>
-                <button class="filter-btn" data-filter="preprint">Preprints</button>
-            </div>
-            <div class="publications-list">
-                <div class="publication-item" data-category="journal">
-                    <div class="pub-icon">
-                        <i class="fas fa-book-open"></i>
-                    </div>
-                    <div class="pub-content">
-                        <h3>Numerical simulation of fractional order double diffusive convective nanofluid flow in a wavy porous enclosure</h3>
-                        <p class="pub-authors">Deepika Parmar, B. V. Rathish Kumar, SVSSNVG Krishna Murthy, Sumant Kumar</p>
-                        <p class="pub-venue">International Journal of Heat and Fluid Flow, 2025 (Q1)</p>
-                        <div class="pub-links">
-                            <a href="https://doi.org/10.1016/j.ijheatfluidflow.2025.109749"><i class="fas fa-external-link-alt"></i> Paper</a>
-                           <!---  <a href="#"><i class="fas fa-code"></i> Code</a> -->
-                           <!---  <a href="#"><i class="fas fa-video"></i> Talk</a> -->
-                            <a href="https://doi.org/10.1016/j.ijheatfluidflow.2025.109749" class="doi-button">DOI</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="publication-item" data-category="journal">
-                    <div class="pub-icon">
-                        <i class="fas fa-book-open"></i>
-                    </div>
-                    <div class="pub-content">
-                        <h3>Fractional nanofluid flow dynamics of thermal transport and entropy generation in a wavy porous enclosure containing a hot circular cylinder</h3>
-                        <p class="pub-authors">Deepika Parmar, SVSSNVG Krishna Murthy, B. V. Rathish Kumar,  Sumant Kumar</p>
-                        <p class="pub-venue">Physics of Fluids, 2025 (Q1)</p>
-                        <div class="pub-links">
-                            <a href="https://doi.org/10.1063/5.0255831"><i class="fas fa-external-link-alt"></i> Paper</a>
-                           <!---  <a href="#"><i class="fas fa-code"></i> Code</a> -->
-                           <!---  <a href="#"><i class="fas fa-video"></i> Talk</a> -->
-                            <a href="https://doi.org/10.1063/5.0255831" class="doi-button">DOI</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="publication-item" data-category="journal">
-                    <div class="pub-icon">
-                        <i class="fas fa-book-open"></i>
-                    </div>
-                    <div class="pub-content">
-                        <h3>ANN based deep collocation method for natural convection in porous media</h3>
-                        <p class="pub-authors">Sumant Kumar, SK Murthy, BVR Kumar</p>
-                        <p class="pub-venue">Neural Computing and Applications, 2024 (Q1)</p>
-                        <div class="pub-links">
-                            <a href="https://doi.org/10.1007/s00521-023-09385-0"><i class="fas fa-external-link-alt"></i> Paper</a>
-                           <!---  <a href="#"><i class="fas fa-code"></i> Code</a> -->
-                          <!---  <a href="#"><i class="fas fa-video"></i> Talk</a>  -->
-                            <a href="https://doi.org/10.1007/s00521-023-09385-0" class="doi-button">DOI</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="publication-item" data-category="journal">
-                    <div class="pub-icon">
-                        <i class="fas fa-book-open"></i>
-                    </div>
-                    <div class="pub-content">
-                        <h3>Thermo-magnetic radiative flow in porous enclosure with deep-learning parameter estimation</h3>
-                        <p class="pub-authors">Sumant Kumar, SK Murthy, BVR Kumar, D Parmar</p>
-                        <p class="pub-venue">International Journal of Mechanical Sciences, 2024 (Q1)</p>
-                        <div class="pub-links">
-                            <a href="https://doi.org/10.1016/j.ijmecsci.2024.109366"><i class="fas fa-external-link-alt"></i> Paper</a>
-                           <!---  <a href="#"><i class="fas fa-code"></i> Code</a> -->
-                          <!---  <a href="#"><i class="fas fa-video"></i> Talk</a>  -->
-                            <a href="https://doi.org/10.1016/j.ijmecsci.2024.109366" class="doi-button">DOI</a>
-                        </div>
-                    </div>
-                </div>
-                
-                  <div class="publication-item" data-category="journal">
-                      <div class="pub-icon">
-                          <i class="fas fa-book-open"></i>
-                      </div>
-                      <div class="pub-content">
-                          <h3>Multi-physics study on double-diffusion convective flow in an inverted T-shaped porous enclosure: ANN-based parametric estimation</h3>
-                          <p class="pub-authors">Sumant Kumar, SK Murthy, BVR Kumar, D Parmar</p>
-                          <p class="pub-venue">Physics Letters A, 2024 (Q1)</p>
-                          <div class="pub-links">
-                              <a href="https://doi.org/10.1016/j.physleta.2024.129681"><i class="fas fa-external-link-alt"></i> Paper</a>
-                             <!---  <a href="#"><i class="fas fa-code"></i> Code</a> -->
-                            <!---  <a href="#"><i class="fas fa-video"></i> Talk</a>  -->
-                              <a href="https://doi.org/10.1016/j.physleta.2024.129681" class="doi-button">DOI</a>
-                          </div>
-                      </div>
-                  </div>
-                
-                   <div class="publication-item" data-category="journal">
-                       <div class="pub-icon">
-                           <i class="fas fa-book-open"></i>
-                       </div>
-                       <div class="pub-content">
-                           <h3>For more publications, Please visit to my google scholar website</h3>
-                         <!---    <p class="pub-authors">Sumant Kumar, SK Murthy, BVR Kumar, D Parmar</p> -->
-                          <!---   <p class="pub-venue">Physics Letters A, 2024 (Q1)</p> -->
-                           <div class="pub-links">
-                               <a href="https://scholar.google.com/citations?user=M5JY2S0AAAAJ&hl=en"><i class="fas fa-external-link-alt"></i> Google Scholar Link</a>
-                              <!---  <a href="#"><i class="fas fa-code"></i> Code</a> -->
-                             <!---  <a href="#"><i class="fas fa-video"></i> Talk</a>  -->
-                              <!--- <a href="https://doi.org/10.1016/j.physleta.2024.129681" class="doi-button">DOI</a>  -->
-                           </div>
-                       </div>
-                   </div>
-                
-                 <!-- Conference Add here -->
-                <div class="publication-item" data-category="conference">
-                    <div class="pub-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <div class="pub-content">
-                        <h3>Deep Learning Based Parametric Estimation in Double-Diffusive Convective Flow</h3>
-                        <p class="pub-authors">Sumant et al.</p>
-                        <p class="pub-venue">6th International Conference on Frontiers in Industrials and Applied Mathematics (FIAM-2023)}, BITS-Pilani, Dubai, UAE, 21-22 Dec, 2023</p>
-                        <div class="pub-links">
-                            <a href="https://link.springer.com/chapter/10.1007/978-981-96-2579-6_10"><i class="fas fa-external-link-alt"></i> Paper</a>
-                            <!--<a href="#"><i class="fas fa-code"></i> Code</a> -->
-                        </div>
-                    </div>
-                </div>
-                
-                 <div class="publication-item" data-category="conference">
-                     <div class="pub-icon">
-                         <i class="fas fa-users"></i>
-                     </div>
-                     <div class="pub-content">
-                         <h3>DL/FNN parameter estimation from penalty finite element flow field and heat analysis of thermo-magnetic natural convection with entropy generation in an inverted T-shaped porous enclosure</h3>
-                         <p class="pub-authors">Sumant et al.</p>
-                         <p class="pub-venue">International Conference on Recent Advances in Fluid Mechanics and Nanoelectronics (ICRAFMN-2023), MIT Bangalore, 12-14 Jul,	2023.	</p>
-                         <div class="pub-links">
-                             <a href="https://conference.manipal.edu/ICRAFMN-2023/"><i class="fas fa-external-link-alt"></i> Paper-Presented</a>
-                             <!--<a href="#"><i class="fas fa-code"></i> Code</a> -->
-                         </div>
-                     </div>
-                 </div>
-                 
-                  <div class="publication-item" data-category="conference">
-                      <div class="pub-icon">
-                          <i class="fas fa-users"></i>
-                      </div>
-                      <div class="pub-content">
-                          <h3>A deep learning-based numerical approach for the natural convection inside a porous media</h3>
-                          <p class="pub-authors">Sumant et al.</p>
-                          <p class="pub-venue">67th Indian Society of Theoretical and Applied Mechanics (ISTAM), IIT Mandi, Mandi, 14-16 Dec, 2022.	</p>
-                          <div class="pub-links">
-                              <a href="https://link.springer.com/article/10.1007/s12572-024-00378-3"><i class="fas fa-external-link-alt"></i> Paper</a>
-                              <!--<a href="#"><i class="fas fa-code"></i> Code</a> -->
-                          </div>
-                      </div>
-                  </div>
-                  
-                  
-                    <div class="publication-item" data-category="conference">
-                        <div class="pub-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <div class="pub-content">
-                            <h3>Influence of circular cold object on the convective flow of hybrid nanofluid in an inverted T-shaped porous enclosure</h3>
-                            <p class="pub-authors">Sumant et al.</p>
-                            <p class="pub-venue">International Conference on Recent Advances in Mathematical Fluid Dynamics (ICRAMFD-2022), MNIT Jaipur, 2-4 Dec, 2022.</p>
-                            <div class="pub-links">
-                                <a href="https://mnit.ac.in/PortalDepartment/documents/deptNewsFiles/news9_20221108_135947000000.pdf"><i class="fas fa-external-link-alt"></i> Paper-Presented</a>
-                                <!--<a href="#"><i class="fas fa-code"></i> Code</a> -->
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Course Coordinator (MDSAI) &amp; Assistant Professor</h3>
+                                <p class="exp-org">Department of Information Technology, Liwa University, Abu Dhabi, UAE</p>
                             </div>
+                            <span class="exp-date">Sep. 2026 – Present</span>
                         </div>
+                        <ul class="exp-details">
+                            <li>Serving as Course Coordinator and Academic Advisor for the Master of Data Science and AI (MDSAI) program (since Oct. 2026), overseeing study plans, registrations, CLO-to-PLO mappings, and course file audits.</li>
+                            <li>Teaching postgraduate and undergraduate courses in Data Mining, Machine Learning, LLMs, and Mathematical Foundations for AI.</li>
+                        </ul>
                     </div>
-                    
-                    <div class="publication-item" data-category="conference">
-                        <div class="pub-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <div class="pub-content">
-                            <h3>Double-diffusive natural convective study of an inverted	T-shaped porous enclosure under the influence of an immersed circular object: a numerical study</h3>
-                            <p class="pub-authors">Sumant et al.</p>
-                            <p class="pub-venue">2nd International Conference on Applied Mathematics and	Computational Sciences (ICAMCS 2022), DIT University, Dehradun, 12-14 Oct, 2022.</p>
-                            <div class="pub-links">
-                                <a href="https://printorders.aip.org/proceedings/3087"><i class="fas fa-external-link-alt"></i> Paper</a>
-                                <!--<a href="#"><i class="fas fa-code"></i> Code</a> -->
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3>R&amp;D Scientist</h3>
+                                <p class="exp-org">ThinkBio.ai</p>
                             </div>
+                            <span class="exp-date">Dec. 2025 – Jul. 2026</span>
                         </div>
+                        <ul class="exp-details">
+                            <li>Conducted industry-oriented R&amp;D applying computational mathematics and AI-driven modeling to scientific and computational biology problems.</li>
+                        </ul>
                     </div>
-                
-                    <div class="publication-item" data-category="conference">
-                        <div class="pub-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <div class="pub-content">
-                            <h3>Influence of a heated circular object on natural convection flow in an inverted T-shaped porous enclosure</h3>
-                            <p class="pub-authors">Sumant et al.</p>
-                            <p class="pub-venue">International Conference on Recent Advances in Fluid Mechanics (ICRAFM-2022)}, Manipal Institute of Technology, Manipal,  4-6 Oct, 2022.</p>
-                            <div class="pub-links">
-                                <a href="https://conference.manipal.edu/ICRAFM-2022/"><i class="fas fa-external-link-alt"></i> Paper</a>
-                                <!--<a href="#"><i class="fas fa-code"></i> Code</a> -->
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Postdoctoral Researcher</h3>
+                                <p class="exp-org">Sorbonne Center for Artificial Intelligence, Sorbonne University Abu Dhabi, UAE</p>
                             </div>
+                            <span class="exp-date">Dec. 2024 – Dec. 2025</span>
                         </div>
+                        <ul class="exp-details">
+                            <li>Conducted research under the <strong>Chair of TotalEnergies, France</strong>, developing Physics-Informed Neural Networks (PINNs) and Graph Neural Network (GNN) surrogate models for subsurface reservoir flow optimization.</li>
+                            <li>Completed a visiting research stay at <strong>TotalEnergies, Pau, France</strong> (Mar. – Apr. 2025) on AI-driven scientific modeling.</li>
+                        </ul>
                     </div>
-                    
-                
-                <!-- Add more publications following the same structure -->
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Senior Research Fellow</h3>
+                                <p class="exp-org">Department of Mathematics &amp; Statistics, IIT Kanpur, India</p>
+                            </div>
+                            <span class="exp-date">Sep. 2024 – Nov. 2024</span>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Investigated morphology, rheology, and bifurcations in pulsatile hemodynamics of clinically observed diseased human abdominal aortic arterial networks using non-invasive imaging data.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Junior Research Fellow</h3>
+                                <p class="exp-org">Department of Mathematics, Banaras Hindu University (BHU), Varanasi, India</p>
+                            </div>
+                            <span class="exp-date">Sep. 2018 – Jan. 2019</span>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Researched mathematical modeling of environmental heterogeneity effects on plankton biodiversity.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Junior Research Fellow</h3>
+                                <p class="exp-org">MRDG Department, Indian Institute of Science (IISc), Bengaluru, India</p>
+                            </div>
+                            <span class="exp-date">Jul. 2016 – Jun. 2017</span>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Conducted interdisciplinary mathematical and computational modeling of cancer cell dynamics.</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Projects Section -->
-    <section id="projects" class="section bg-light">
+    <section id="projects" class="section">
         <div class="container">
-            <h2 class="section-title">Projects</h2>
+            <h2 class="section-title">Selected Research Projects</h2>
             <div class="projects-grid">
-                <div class="project-card">
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="ai.png" alt="Bias Detection Tool">
+                        <img src="ai.png" alt="Reservoir surrogate modeling using PINNs and GNNs">
                     </div>
                     <div class="project-content">
-                        <h3>Reservoir surrogate modeling using PINNS, and GNN</h3>
-                        <p>An open-source toolkit for detecting and mitigating bias in machine learning models across different demographics.</p>
+                        <h3>Reservoir Surrogate Modeling with PINNs &amp; GNNs</h3>
+                        <p>Developed physics-informed neural networks and graph neural network surrogate models to accelerate subsurface multiphase flow simulation and optimization under the TotalEnergies Chair at SCAI.</p>
                         <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">PyTorch</span>
-                            <span class="tech-tag">Matplotlib</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#"><i class="fab fa-github"></i> Code</a>
-                            <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <span>Python</span>
+                            <span>PyTorch</span>
+                            <span>PINNs</span>
+                            <span>GNNs</span>
                         </div>
                     </div>
-                </div>
-                
-                <div class="project-card">
+                </article>
+
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="arteries.png" alt="Bias Detection Tool">
+                        <img src="arteries.png" alt="Hemodynamic and rheological modeling of human abdominal aortic arterial networks">
                     </div>
                     <div class="project-content">
-                        <h3>Rheological modeling of human abdominal aortic arterial network</h3>
-                        <!--<p>An open-source toolkit for detecting and mitigating bias in machine learning models across different demographics.</p>-->
+                        <h3>Pulsatile Hemodynamics in Diseased Arterial Networks</h3>
+                        <p>Computational fluid dynamics study examining the effects of vessel morphology, non-Newtonian blood rheology, and bifurcations in patient-specific human abdominal aortic arterial networks (IIT Kanpur).</p>
                         <div class="project-tech">
-                            <span class="tech-tag">CFD</span>
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Tecplot</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#"><i class="fab fa-github"></i> Code</a>
-                            <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <span>CFD</span>
+                            <span>Python</span>
+                            <span>Tecplot</span>
+                            <span>Biomechanics</span>
                         </div>
                     </div>
-                </div>
-                
-                <div class="project-card">
+                </article>
+
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="plant.png" alt="Bias Detection Tool">
+                        <img src="plant.png" alt="Mathematical modeling of environmental heterogeneity and plankton biodiversity">
                     </div>
                     <div class="project-content">
-                        <h3>Effects of environmental heterogenity on Plankton bBiodiversity</h3>
+                        <h3>Environmental Heterogeneity &amp; Plankton Biodiversity</h3>
+                        <p>Nonlinear dynamical systems and numerical simulation framework analyzing how spatial environmental heterogeneity shapes plankton ecosystem stability and species coexistence (BHU).</p>
                         <div class="project-tech">
-                            <span class="tech-tag">Matlab</span>
-                            <span class="tech-tag">Matplotlib</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#"><i class="fab fa-github"></i> Code</a>
-                            <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <span>MATLAB</span>
+                            <span>Dynamical Systems</span>
+                            <span>Matplotlib</span>
                         </div>
                     </div>
-                </div>
-                <!-- Add more project cards -->
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
+    <!-- Education & Awards Section -->
+    <section id="education" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Skills & Technologies</h2>
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Programming</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <span class="skill-name">Python</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 85%"></div>
-                            </div>
+            <h2 class="section-title">Education &amp; Honors</h2>
+            <div class="edu-awards-grid">
+                <div class="edu-column">
+                    <h3 class="subsection-title"><i class="fas fa-university"></i> Academic Degrees</h3>
+                    <div class="edu-card">
+                        <div class="edu-top">
+                            <h4>Ph.D. in Applied Mathematics</h4>
+                            <span class="edu-year">2019 – 2024</span>
                         </div>
-                        <div class="skill-item">
-                            <span class="skill-name">R</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 75%"></div>
-                            </div>
+                        <p class="edu-org">Defence Institute of Advanced Technology (DIAT), Pune, India</p>
+                        <p class="edu-detail"><strong>Thesis:</strong> <em>Multiphysics Analysis of Convective Flow in Complex Porous Enclosure Based on Penalty-FEM and Deep Learning Approach</em></p>
+                        <p class="edu-detail"><strong>Supervisors:</strong> Prof. S. V. S. S. N. V. G. Krishna Murthy (DIAT) &amp; Prof. B. V. Rathish Kumar (IIT Kanpur)</p>
+                    </div>
+                    <div class="edu-card">
+                        <div class="edu-top">
+                            <h4>M.Sc. in Mathematics</h4>
+                            <span class="edu-year">2014 – 2016</span>
                         </div>
-                           <div class="skill-item">
-                               <span class="skill-name">C/C++</span>
-                               <div class="skill-bar">
-                                   <div class="skill-level" style="width: 90%"></div>
-                               </div>
-                           </div>
-                        <!-- Add more skills -->
+                        <p class="edu-org">Central University of South Bihar, Gaya, India</p>
+                    </div>
+                    <div class="edu-card">
+                        <div class="edu-top">
+                            <h4>B.Sc. in Mathematics</h4>
+                            <span class="edu-year">2011 – 2014</span>
+                        </div>
+                        <p class="edu-org">St. Xavier's College, Ranchi, India</p>
                     </div>
                 </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-cogs"></i> Tools & Frameworks</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">PyTorch</span>
-                        <span class="skill-tag">TensorFlow</span>
-                        <span class="skill-tag">Scikit-learn</span>
-                        <span class="skill-tag">Hugging Face</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Matplotlib</span>
+
+                <div class="awards-column">
+                    <h3 class="subsection-title"><i class="fas fa-award"></i> Awards &amp; National Fellowships</h3>
+                    <div class="award-card">
+                        <h4>GATE (Mathematics)</h4>
+                        <p>All India Rank <strong>108</strong> (2019) &middot; All India Rank <strong>945</strong> (2018)</p>
+                    </div>
+                    <div class="award-card">
+                        <h4>CSIR-NET National Eligibility</h4>
+                        <p>All India Rank <strong>72</strong> (Jun. 2018) &middot; AIR <strong>80</strong> (Dec. 2017) &middot; AIR <strong>88</strong> (Dec. 2018)</p>
+                    </div>
+                    <div class="award-card">
+                        <h4>CSIR-HRDG International Travel Grant</h4>
+                        <p>Awarded by the Government of India for international conference presentation (Dec. 2023)</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Service & Technical Skills Section -->
+    <section id="service" class="section">
+        <div class="container">
+            <h2 class="section-title">Academic Service &amp; Technical Stack</h2>
+            <div class="service-skills-grid">
+                <div class="service-box">
+                    <h3 class="subsection-title"><i class="fas fa-handshake"></i> Leadership &amp; Peer Review</h3>
+                    <ul class="service-list">
+                        <li><strong>College Advisory Board (2026–2027):</strong> Advising on industry-aligned academic strategy and curriculum development at Liwa University.</li>
+                        <li><strong>IT Activity Committee (2026–2027):</strong> Coordinating faculty and student technical workshops and institutional events across Abu Dhabi and Al Ain campuses.</li>
+                        <li><strong>Journal Peer Reviewer:</strong> <em>Physics of Fluids</em>, <em>Numerical Heat Transfer: Part A</em>, and <em>Multiscale and Multidisciplinary Modeling, Experiments and Design</em>.</li>
+                        <li><strong>Conference Organization:</strong> Volunteer, 7th International Conference on Data Management, Analytics &amp; Innovation (DIAT, Pune, 2023).</li>
+                    </ul>
+                </div>
+
+                <div class="skills-box">
+                    <h3 class="subsection-title"><i class="fas fa-laptop-code"></i> Technical Stack</h3>
+                    <div class="skill-group">
+                        <h4>Programming &amp; AI Frameworks</h4>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>PyTorch</span>
+                            <span>TensorFlow</span>
+                            <span>Scikit-learn</span>
+                            <span>Hugging Face</span>
+                            <span>C / C++</span>
+                            <span>Fortran</span>
+                            <span>R</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Numerical Simulation &amp; HPC</h4>
+                        <div class="skill-tags">
+                            <span>FreeFEM++</span>
+                            <span>MATLAB</span>
+                            <span>ANSYS Fluent</span>
+                            <span>CompuCell3D</span>
+                            <span>CDAC PARAM Siddhi HPC</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Data Analytics, Visualization &amp; Typesetting</h4>
+                        <div class="skill-tags">
+                            <span>NumPy &amp; Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>ParaView</span>
+                            <span>PyVista</span>
+                            <span>Tecplot</span>
+                            <span>Mayavi</span>
+                            <span>KNIME &amp; WEKA</span>
+                            <span>Power BI</span>
+                            <span>LaTeX</span>
+                            <span>Git &amp; GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Contact Section -->
     <section id="contact" class="section bg-dark">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-container">
-                <div class="contact-info">
+            <h2 class="section-title">Contact &amp; Collaborations</h2>
+            <div class="contact-grid">
+                <div class="contact-details">
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i>
                         <div>
-                            <h3>Email</h3>
-                            <p>noreply@gmail.com</p>
+                            <h3>Official Email</h3>
+                            <a href="mailto:sumant.kumar@lu.ac.ae">sumant.kumar@lu.ac.ae</a>
                         </div>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-map-marker-alt"></i>
                         <div>
-                            <h3>Location</h3>
-                            <p>Sorbonne University Abu Dhabi, UAE</p>
+                            <h3>Affiliation</h3>
+                            <p>Department of Information Technology<br>Liwa University, Abu Dhabi Campus, UAE</p>
                         </div>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-file-pdf"></i>
                         <div>
-                            <h3>CV</h3>
-                            <a href="Sumant_CV.pdf" class="cv-link">Download PDF</a>
+                            <h3>Curriculum Vitae</h3>
+                            <a href="Sumant_CV.pdf" target="_blank" rel="noopener">Download Updated CV (PDF)</a>
                         </div>
                     </div>
                 </div>
-                <form class="contact-form">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
-                    <textarea placeholder="Your Message" rows="5" required></textarea>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
+
+                <div class="collab-card">
+                    <h3>Work With Me</h3>
+                    <p>
+                        I welcome inquiries regarding research collaborations, invited talks, and student supervision in <strong>Scientific Machine Learning (PINNs &amp; GNNs)</strong>, <strong>Computational Fluid Dynamics</strong>, <strong>Large Language Models</strong>, and <strong>Data Mining</strong>.
+                    </p>
+                    <p>
+                        Prospective M.Sc. (MDSAI) students and collaborators are encouraged to reach out directly via email with a brief note on your topic of interest.
+                    </p>
+                    <a href="mailto:sumant.kumar@lu.ac.ae?subject=Academic%20Inquiry%20-%20Dr.%20Sumant%20Kumar" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send an Email
+                    </a>
+                </div>
             </div>
         </div>
     </section>
@@ -580,12 +870,77 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Sumant. All rights reserved.</p>
-            <p>Designed with HTML, CSS, and JavaScript</p>
+            <p>&copy; 2026 Dr. Sumant Kumar. All rights reserved.</p>
         </div>
     </footer>
 
-    <!-- JavaScript for interactivity -->
-    <script src="script.js"></script>
+    <!-- Built-in Interactivity (Mobile Menu, Publication Filter, Dark/Light Theme) -->
+    <script>
+        // Mobile navigation toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        if (menuToggle && navLinks) {
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                const icon = menuToggle.querySelector('i');
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                    const icon = menuToggle.querySelector('i');
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-times');
+                });
+            });
+        }
+
+        // Publication category filter
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const pubCards = document.querySelectorAll('.pub-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+
+                pubCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    card.style.display = (filter === 'all' || category === filter) ? 'flex' : 'none';
+                });
+            });
+        });
+
+        // Theme toggle (Light / Dark) with system preference support
+        const themeToggle = document.getElementById('theme-toggle');
+        const root = document.documentElement;
+        const savedTheme = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+        function applyTheme(theme) {
+            root.setAttribute('data-theme', theme);
+            const icon = themeToggle.querySelector('i');
+            if (theme === 'dark') {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            }
+        }
+
+        applyTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
+
+        themeToggle.addEventListener('click', () => {
+            const current = root.getAttribute('data-theme');
+            const next = current === 'dark' ? 'light' : 'dark';
+            applyTheme(next);
+            localStorage.setItem('theme', next);
+        });
+    </script>
 </body>
 </html>
