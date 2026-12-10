@@ -120,6 +120,14 @@ img {
     border-radius: 2px;
 }
 
+.section-intro {
+    max-width: 720px;
+    margin: -26px auto 36px;
+    text-align: center;
+    font-size: 0.98rem;
+    color: var(--text-muted);
+}
+
 .subsection-title {
     font-family: 'Inter', sans-serif;
     font-size: 1.15rem;
@@ -226,11 +234,11 @@ img {
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 24px;
+    gap: 20px;
 }
 
 .nav-links a {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     font-weight: 500;
     color: var(--text-muted);
     transition: var(--transition);
@@ -645,6 +653,8 @@ img {
     border-radius: var(--radius);
     padding: 22px;
     box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
     transition: var(--transition);
 }
 
@@ -655,6 +665,7 @@ img {
 
 .course-level {
     display: inline-block;
+    align-self: flex-start;
     font-size: 0.75rem;
     font-weight: 600;
     padding: 3px 10px;
@@ -682,6 +693,25 @@ img {
     margin-bottom: 6px;
 }
 
+.course-link {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    transition: var(--transition);
+}
+
+.course-link i {
+    font-size: 0.7rem;
+    color: var(--primary);
+    opacity: 0.85;
+    flex-shrink: 0;
+}
+
+.course-link:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
 .teaching-term {
     font-size: 0.85rem;
     font-weight: 500;
@@ -694,6 +724,22 @@ img {
     color: var(--text-muted);
 }
 
+.card-material-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: auto;
+    padding-top: 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary);
+    transition: var(--transition);
+}
+
+.card-material-link:hover {
+    text-decoration: underline;
+}
+
 .compact-list {
     padding-left: 18px;
     margin-top: 8px;
@@ -703,6 +749,93 @@ img {
 
 .compact-list li {
     margin-bottom: 6px;
+}
+
+/* ===== TEACHING MATERIALS & OPEN RESOURCES ===== */
+.repo-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 32px;
+    box-shadow: var(--shadow-sm);
+}
+
+.repo-banner-content h3 {
+    font-size: 1.25rem;
+    margin-bottom: 6px;
+}
+
+.repo-banner-content p {
+    font-size: 0.94rem;
+    color: var(--text-muted);
+    max-width: 700px;
+}
+
+.repo-banner-action {
+    flex-shrink: 0;
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.resource-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+}
+
+.resource-desc {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    margin-top: -10px;
+    margin-bottom: 16px;
+}
+
+.resource-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.resource-list a {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: var(--bg-alt);
+    border: 1px solid var(--border);
+    font-size: 0.86rem;
+    color: var(--text);
+    transition: var(--transition);
+}
+
+.resource-list a i {
+    font-size: 0.72rem;
+    color: var(--primary);
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.resource-list a:hover {
+    border-color: var(--primary);
+    background-color: var(--primary-soft);
+    color: var(--heading);
 }
 
 /* ===== EXPERIENCE TIMELINE ===== */
@@ -731,7 +864,7 @@ img {
     height: 12px;
     border-radius: 50%;
     background-color: var(--primary);
-    border: 3px solid var(--bg-alt);
+    border: 3px solid var(--bg);
 }
 
 .timeline-card {
@@ -1077,8 +1210,14 @@ img {
     .about-grid,
     .edu-awards-grid,
     .service-skills-grid,
-    .contact-grid {
+    .contact-grid,
+    .resources-grid {
         grid-template-columns: 1fr;
+    }
+
+    .repo-banner {
+        flex-direction: column;
+        align-items: flex-start;
     }
 
     .teaching-grid,
@@ -1087,7 +1226,7 @@ img {
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 820px) {
     .menu-toggle {
         display: inline-flex;
     }
