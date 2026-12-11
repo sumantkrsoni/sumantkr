@@ -9,20 +9,23 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation Bar -->
     <nav class="navbar" id="navbar">
         <div class="container nav-container">
-            <a href="#home" class="logo">Dr. Sumant Kumar</a>
+            <a href="#home" class="logo">
+                <span class="logo-dot" aria-hidden="true"></span>
+                Dr. Sumant Kumar
+            </a>
             <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#publications">Publications</a></li>
                 <li><a href="#teaching">Teaching</a></li>
                 <li><a href="#resources">Resources</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="#projects">Research</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#service">Service</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -38,22 +41,23 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- Hero Section with Interactive Node-Link Graph -->
     <header id="home" class="hero">
+        <canvas id="hero-network-canvas" aria-hidden="true"></canvas>
+        <div class="hero-grid-overlay" aria-hidden="true"></div>
         <div class="container hero-grid">
             <div class="hero-content">
                 <span class="hero-badge">Liwa University &middot; Abu Dhabi, UAE</span>
                 <h1>Dr. Sumant Kumar</h1>
                 <p class="hero-subtitle">Assistant Professor &amp; Course Coordinator (M.Sc. in Data Science &amp; AI)</p>
-                <p class="hero-affiliation">Department of Information Technology, Liwa University</p>
+                <p class="hero-affiliation">Dept of IT, College of Engineering and Computing, Liwa University, AD-Campus</p>
                 <p class="hero-focus">
                     Working at the intersection of <strong>Scientific Machine Learning</strong>, <strong>Computational Mathematics</strong>, <strong>Multiphysics Simulation</strong>, and <strong>Applied AI</strong>.
                 </p>
                 <div class="hero-buttons">
-                    <a href="#publications" class="btn btn-primary"><i class="fas fa-book-open"></i> Publications</a>
-                    <a href="#resources" class="btn btn-outline"><i class="fas fa-chalkboard-teacher"></i> Course Materials</a>
-                    <a href="Sumant_CV.pdf" class="btn btn-outline" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> CV</a>
-                    <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+                    <a href="#projects" class="btn btn-primary"><i class="fas fa-project-diagram"></i> Explore Research</a>
+                    <a href="#publications" class="btn btn-outline"><i class="fas fa-book-open"></i> Publications</a>
+                    <a href="#resources" class="btn btn-ghost">Course Materials &rarr;</a>
                 </div>
                 <div class="social-links">
                     <a href="https://scholar.google.com/citations?user=M5JY2S0AAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
@@ -61,12 +65,18 @@
                     <a href="https://github.com/sumantkrsoni" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/sumant-kumar-b61b93313/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                     <a href="https://x.com/Sumant_DIAT" target="_blank" rel="noopener" title="X (Twitter)" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
-                    <a href="mailto:sumant.kumar@lu.ac.ae" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="mailto:sumantkrsoni@hotmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
             <div class="hero-image-wrapper">
-                <div class="hero-image">
-                    <img src="skpic.jpeg" alt="Portrait of Dr. Sumant Kumar">
+                <div class="hero-image-frame">
+                    <div class="hero-image">
+                        <img src="skpic.jpeg" alt="Portrait of Dr. Sumant Kumar">
+                    </div>
+                    <div class="hero-caption">
+                        <span class="caption-dot"></span>
+                        <span>Applied Math &middot; SciML &middot; AI</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -75,7 +85,10 @@
     <!-- About Section -->
     <section id="about" class="section">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
+            <div class="section-header">
+                <span class="section-kicker">Academic Profile</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
             <div class="about-grid">
                 <div class="about-text">
                     <p>
@@ -122,7 +135,10 @@
     <!-- Publications Section -->
     <section id="publications" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Publications &amp; Talks</h2>
+            <div class="section-header">
+                <span class="section-kicker">Scholarly Output</span>
+                <h2 class="section-title">Publications &amp; Talks</h2>
+            </div>
             <div class="filter-bar" role="tablist" aria-label="Filter publications">
                 <button class="filter-btn active" data-filter="all">All (23)</button>
                 <button class="filter-btn" data-filter="journal">Journal Articles (15)</button>
@@ -476,7 +492,10 @@
     <!-- Teaching Section -->
     <section id="teaching" class="section">
         <div class="container">
-            <h2 class="section-title">Teaching</h2>
+            <div class="section-header">
+                <span class="section-kicker">Education &amp; Curriculum</span>
+                <h2 class="section-title">Teaching</h2>
+            </div>
 
             <div class="teaching-institution">
                 <div class="inst-header">
@@ -594,7 +613,10 @@
     <!-- Open Teaching Materials & Student Resources Section -->
     <section id="resources" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Teaching Materials &amp; Open Resources</h2>
+            <div class="section-header">
+                <span class="section-kicker">Open Courseware</span>
+                <h2 class="section-title">Teaching Materials &amp; Open Resources</h2>
+            </div>
             <p class="section-intro">
                 Curated open-access lecture notes, hands-on lab workflows, public datasets, and scientific computing tools for students and researchers in Data Science, AI, and Applied Mathematics.
             </p>
@@ -614,15 +636,16 @@
                     </a>
                 </div>
             </div>
-
-
         </div>
     </section>
 
     <!-- Experience Section -->
     <section id="experience" class="section">
         <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
+            <div class="section-header">
+                <span class="section-kicker">Career Trajectory</span>
+                <h2 class="section-title">Professional Experience</h2>
+            </div>
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
@@ -725,10 +748,34 @@
         </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Projects & Interactive Research Constellation Section -->
     <section id="projects" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Selected Research Projects</h2>
+            <div class="section-header">
+                <span class="section-kicker">Research Network &amp; Projects</span>
+                <h2 class="section-title">Selected Research Projects</h2>
+            </div>
+
+            <!-- Interactive Research Constellation (SCAI-inspired star-map) -->
+            <div class="constellation-shell">
+                <div class="constellation-stage" id="constellation-stage">
+                    <canvas id="research-constellation-canvas" aria-label="Interactive research topics network"></canvas>
+                    <div class="constellation-hint">Move cursor across the graph &middot; Click any node to inspect</div>
+                </div>
+                <div class="constellation-panel" id="constellation-panel">
+                    <span class="constellation-tag" id="constellation-tag">Core Pillar</span>
+                    <h3 id="constellation-title">Scientific &amp; Physics-Informed ML</h3>
+                    <p id="constellation-desc">Integrating governing PDEs with deep neural networks (PINNs, DCM, and GNN surrogates) for multiphysics simulation and inverse parameter estimation.</p>
+                    <div class="constellation-nav">
+                        <button type="button" class="node-pill active" data-node="0">PINNs &amp; GNNs</button>
+                        <button type="button" class="node-pill" data-node="1">Porous Media CFD</button>
+                        <button type="button" class="node-pill" data-node="2">Hemodynamics</button>
+                        <button type="button" class="node-pill" data-node="3">Computational Biology</button>
+                        <button type="button" class="node-pill" data-node="4">LLMs &amp; Data Mining</button>
+                    </div>
+                </div>
+            </div>
+
             <div class="projects-grid">
                 <article class="project-card">
                     <div class="project-image">
@@ -783,7 +830,10 @@
     <!-- Education & Awards Section -->
     <section id="education" class="section">
         <div class="container">
-            <h2 class="section-title">Education &amp; Honors</h2>
+            <div class="section-header">
+                <span class="section-kicker">Academic Credentials</span>
+                <h2 class="section-title">Education &amp; Honors</h2>
+            </div>
             <div class="edu-awards-grid">
                 <div class="edu-column">
                     <h3 class="subsection-title"><i class="fas fa-university"></i> Academic Degrees</h3>
@@ -834,7 +884,10 @@
     <!-- Service & Technical Skills Section -->
     <section id="service" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Academic Service &amp; Technical Stack</h2>
+            <div class="section-header">
+                <span class="section-kicker">Community &amp; Engineering</span>
+                <h2 class="section-title">Academic Service &amp; Technical Stack</h2>
+            </div>
             <div class="service-skills-grid">
                 <div class="service-box">
                     <h3 class="subsection-title"><i class="fas fa-handshake"></i> Leadership &amp; Peer Review</h3>
@@ -894,28 +947,37 @@
     <!-- Contact Section -->
     <section id="contact" class="section bg-dark">
         <div class="container">
-            <h2 class="section-title">Contact &amp; Collaborations</h2>
+            <div class="section-header">
+                <span class="section-kicker kicker-light">Get In Touch</span>
+                <h2 class="section-title">Contact &amp; Collaborations</h2>
+            </div>
             <div class="contact-grid">
                 <div class="contact-details">
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i>
                         <div>
-                            <h3>Official Email</h3>
-                            <a href="mailto:sumant.kumar@lu.ac.ae">sumant.kumar@lu.ac.ae</a>
+                            <h3>Email</h3>
+                            <a href="mailto:sumantkrsoni@hotmail.com">sumantkrsoni@hotmail.com</a>
                         </div>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-map-marker-alt"></i>
                         <div>
                             <h3>Affiliation</h3>
-                            <p>Department of Information Technology<br>Liwa University, Abu Dhabi Campus, UAE</p>
+                            <p>Department of Information Technology<br>College of Engineering and Computing<br>Liwa University, Abu Dhabi Campus, UAE</p>
                         </div>
                     </div>
                     <div class="contact-item">
-                        <i class="fas fa-file-pdf"></i>
+                        <i class="fas fa-globe"></i>
                         <div>
-                            <h3>Curriculum Vitae</h3>
-                            <a href="Sumant_CV.pdf" target="_blank" rel="noopener">Download Updated CV (PDF)</a>
+                            <h3>Academic Profiles</h3>
+                            <div class="contact-profile-links">
+                                <a href="https://scholar.google.com/citations?user=M5JY2S0AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+                                <span>&middot;</span>
+                                <a href="https://orcid.org/0000-0001-6630-0637" target="_blank" rel="noopener">ORCID</a>
+                                <span>&middot;</span>
+                                <a href="https://github.com/sumantkrsoni" target="_blank" rel="noopener">GitHub</a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -928,7 +990,7 @@
                     <p>
                         Prospective M.Sc. (MDSAI) students and collaborators are encouraged to reach out directly via email with a brief note on your topic of interest.
                     </p>
-                    <a href="mailto:sumant.kumar@lu.ac.ae?subject=Academic%20Inquiry%20-%20Dr.%20Sumant%20Kumar" class="btn btn-primary">
+                    <a href="mailto:sumantkrsoni@hotmail.com?subject=Academic%20Inquiry%20-%20Dr.%20Sumant%20Kumar" class="btn btn-primary">
                         <i class="fas fa-paper-plane"></i> Send an Email
                     </a>
                 </div>
@@ -939,13 +1001,13 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 Dr. Sumant Kumar. All rights reserved.</p>
+            <p>&copy; 2026 Dr. Sumant Kumar &middot; Liwa University, Abu Dhabi</p>
         </div>
     </footer>
 
-    <!-- Built-in Interactivity (Mobile Menu, Publication Filter, Dark/Light Theme) -->
+    <!-- Built-in Interactivity: Navigation, Filters, Theme, Hero Graph, Research Constellation -->
     <script>
-        // Mobile navigation toggle
+        // 1. Mobile navigation toggle
         const menuToggle = document.getElementById('menu-toggle');
         const navLinks = document.getElementById('nav-links');
 
@@ -967,7 +1029,7 @@
             });
         }
 
-        // Publication category filter
+        // 2. Publication category filter
         const filterButtons = document.querySelectorAll('.filter-btn');
         const pubCards = document.querySelectorAll('.pub-card');
 
@@ -984,7 +1046,7 @@
             });
         });
 
-        // Theme toggle (Light / Dark) with system preference support
+        // 3. Theme toggle (Light / Dark) with system preference support
         const themeToggle = document.getElementById('theme-toggle');
         const root = document.documentElement;
         const savedTheme = localStorage.getItem('theme');
@@ -1010,6 +1072,462 @@
             applyTheme(next);
             localStorage.setItem('theme', next);
         });
+
+        // 4. Interactive Hero Node-Link Graph (SCAI-inspired cursor-reactive constellation)
+        (function () {
+            const hero = document.getElementById('home');
+            const canvas = document.getElementById('hero-network-canvas');
+            if (!hero || !canvas) return;
+
+            const ctx = canvas.getContext('2d');
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            const config = {
+                nodeColor: '147, 197, 253',
+                hubColor: '56, 189, 248',
+                accentColor: '245, 158, 11',
+                lineColor: '96, 165, 250',
+                connectDistance: 145,
+                mouseRadius: 190,
+                repelStrength: 0.055,
+                baseSpeed: 0.36
+            };
+
+            let width = 0;
+            let height = 0;
+            let nodes = [];
+            const mouse = { x: null, y: null, active: false };
+
+            function resizeCanvas() {
+                const rect = hero.getBoundingClientRect();
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                width = rect.width;
+                height = rect.height;
+                canvas.width = width * dpr;
+                canvas.height = height * dpr;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                const targetCount = Math.min(82, Math.max(34, Math.floor((width * height) / 13000)));
+                initNodes(targetCount);
+            }
+
+            function initNodes(count) {
+                nodes = Array.from({ length: count }, (_, idx) => {
+                    const angle = Math.random() * Math.PI * 2;
+                    const speed = (0.45 + Math.random() * 0.55) * config.baseSpeed;
+                    const isHub = idx % 10 === 0;
+                    const isAccent = idx % 17 === 0;
+                    return {
+                        x: Math.random() * width,
+                        y: Math.random() * height,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed,
+                        radius: isHub ? 3.2 : (1.5 + Math.random() * 1.6),
+                        isHub,
+                        isAccent,
+                        phase: Math.random() * Math.PI * 2
+                    };
+                });
+            }
+
+            function drawFrame(time) {
+                ctx.clearRect(0, 0, width, height);
+                const t = (time || 0) * 0.0015;
+
+                // Update node positions and apply smooth cursor perturbation
+                for (const node of nodes) {
+                    if (!prefersReducedMotion) {
+                        node.x += node.vx;
+                        node.y += node.vy;
+
+                        if (node.x <= 4) { node.x = 4; node.vx = Math.abs(node.vx); }
+                        if (node.x >= width - 4) { node.x = width - 4; node.vx = -Math.abs(node.vx); }
+                        if (node.y <= 4) { node.y = 4; node.vy = Math.abs(node.vy); }
+                        if (node.y >= height - 4) { node.y = height - 4; node.vy = -Math.abs(node.vy); }
+
+                        if (mouse.active && mouse.x !== null) {
+                            const dx = node.x - mouse.x;
+                            const dy = node.y - mouse.y;
+                            const dist = Math.hypot(dx, dy);
+
+                            if (dist > 1 && dist < config.mouseRadius) {
+                                const force = (1 - dist / config.mouseRadius) * config.repelStrength;
+                                node.vx += (dx / dist) * force;
+                                node.vy += (dy / dist) * force;
+                            }
+                        }
+
+                        const speed = Math.hypot(node.vx, node.vy);
+                        if (speed > config.baseSpeed * 2.4) {
+                            node.vx *= 0.955;
+                            node.vy *= 0.955;
+                        }
+                    }
+                }
+
+                // Draw node-to-node edges
+                for (let i = 0; i < nodes.length; i++) {
+                    const a = nodes[i];
+                    for (let j = i + 1; j < nodes.length; j++) {
+                        const b = nodes[j];
+                        const dist = Math.hypot(a.x - b.x, a.y - b.y);
+                        if (dist < config.connectDistance) {
+                            let boost = 1;
+                            if (mouse.active && mouse.x !== null) {
+                                const midDist = Math.hypot((a.x + b.x) / 2 - mouse.x, (a.y + b.y) / 2 - mouse.y);
+                                if (midDist < config.mouseRadius) {
+                                    boost = 1 + (1 - midDist / config.mouseRadius) * 1.3;
+                                }
+                            }
+                            const alpha = Math.min(0.65, (1 - dist / config.connectDistance) * 0.28 * boost);
+                            ctx.beginPath();
+                            ctx.moveTo(a.x, a.y);
+                            ctx.lineTo(b.x, b.y);
+                            ctx.strokeStyle = `rgba(${config.lineColor}, ${alpha.toFixed(3)})`;
+                            ctx.lineWidth = boost > 1.3 ? 1.25 : 0.9;
+                            ctx.stroke();
+                        }
+                    }
+
+                    // Interactive cursor tether lines
+                    if (mouse.active && mouse.x !== null) {
+                        const mDist = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+                        if (mDist < config.mouseRadius) {
+                            const alpha = (1 - mDist / config.mouseRadius) * 0.5;
+                            ctx.beginPath();
+                            ctx.moveTo(mouse.x, mouse.y);
+                            ctx.lineTo(a.x, a.y);
+                            ctx.strokeStyle = `rgba(${config.hubColor}, ${alpha.toFixed(3)})`;
+                            ctx.lineWidth = 1.1;
+                            ctx.stroke();
+                        }
+                    }
+                }
+
+                // Draw nodes with subtle glow on hubs and cursor-proximate points
+                for (const node of nodes) {
+                    let nearMouse = 0;
+                    if (mouse.active && mouse.x !== null) {
+                        const mDist = Math.hypot(node.x - mouse.x, node.y - mouse.y);
+                        if (mDist < config.mouseRadius) {
+                            nearMouse = 1 - mDist / config.mouseRadius;
+                        }
+                    }
+
+                    const pulse = node.isHub ? Math.sin(t + node.phase) * 0.4 : 0;
+                    const r = node.radius + pulse + nearMouse * 1.4;
+                    const color = node.isAccent ? config.accentColor : (node.isHub ? config.hubColor : config.nodeColor);
+
+                    if (node.isHub || nearMouse > 0.25) {
+                        ctx.beginPath();
+                        ctx.arc(node.x, node.y, r + 5, 0, Math.PI * 2);
+                        ctx.fillStyle = `rgba(${color}, ${(0.12 + nearMouse * 0.16).toFixed(3)})`;
+                        ctx.fill();
+                    }
+
+                    ctx.beginPath();
+                    ctx.arc(node.x, node.y, Math.max(1.2, r), 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(${color}, ${(0.68 + nearMouse * 0.3).toFixed(3)})`;
+                    ctx.fill();
+                }
+
+                if (!prefersReducedMotion) {
+                    requestAnimationFrame(drawFrame);
+                }
+            }
+
+            hero.addEventListener('mousemove', (e) => {
+                const rect = hero.getBoundingClientRect();
+                mouse.x = e.clientX - rect.left;
+                mouse.y = e.clientY - rect.top;
+                mouse.active = true;
+            });
+
+            hero.addEventListener('mouseleave', () => {
+                mouse.active = false;
+            });
+
+            window.addEventListener('resize', resizeCanvas);
+            resizeCanvas();
+            drawFrame();
+        })();
+
+        // 5. Interactive Research Constellation (SCAI-inspired radial research network)
+        (function () {
+            const stage = document.getElementById('constellation-stage');
+            const canvas = document.getElementById('research-constellation-canvas');
+            const tagEl = document.getElementById('constellation-tag');
+            const titleEl = document.getElementById('constellation-title');
+            const descEl = document.getElementById('constellation-desc');
+            const pills = document.querySelectorAll('.node-pill');
+
+            if (!stage || !canvas) return;
+            const ctx = canvas.getContext('2d');
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            const topics = [
+                {
+                    label: 'PINNs & GNNs',
+                    tag: 'Core Pillar · SCAI / TotalEnergies & DIAT',
+                    title: 'Scientific & Physics-Informed ML',
+                    desc: 'Integrating governing PDEs with deep neural networks (PINNs, deep collocation methods, and GNN surrogates) for reservoir optimization and inverse parameter estimation.',
+                    angle: -Math.PI * 0.68,
+                    distFactor: 0.62,
+                    size: 11,
+                    color: '#38bdf8'
+                },
+                {
+                    label: 'Porous Media CFD',
+                    tag: '15 Peer-Reviewed Articles · Q1/Q2',
+                    title: 'Multiphysics & Convective Heat Transfer',
+                    desc: 'Penalty finite element and fractional-order numerical modeling of thermo-magnetic, radiative, and double-diffusive nanofluid convection in complex porous enclosures.',
+                    angle: -Math.PI * 0.18,
+                    distFactor: 0.66,
+                    size: 10,
+                    color: '#60a5fa'
+                },
+                {
+                    label: 'Hemodynamics',
+                    tag: 'IIT Kanpur Collaboration',
+                    title: 'Patient-Specific Arterial Flow Modeling',
+                    desc: 'Computational fluid dynamics analyzing morphology, non-Newtonian blood rheology, and bifurcations in clinically observed diseased abdominal aortic networks.',
+                    angle: Math.PI * 0.28,
+                    distFactor: 0.62,
+                    size: 8.5,
+                    color: '#818cf8'
+                },
+                {
+                    label: 'Computational Biology',
+                    tag: 'ThinkBio.ai · IISc · BHU',
+                    title: 'AI & Dynamical Systems in Biology',
+                    desc: 'Interdisciplinary AI modeling for biotechnology R&D, cancer cell dynamics, and nonlinear ecological modeling of plankton biodiversity under spatial heterogeneity.',
+                    angle: Math.PI * 0.72,
+                    distFactor: 0.64,
+                    size: 8.5,
+                    color: '#34d399'
+                },
+                {
+                    label: 'LLMs & Data Mining',
+                    tag: 'Liwa University · MDSAI Program',
+                    title: 'Applied AI, LLMs & Data Science',
+                    desc: 'Postgraduate and undergraduate instruction and applied research in transformer architectures, large language models, feature engineering, and sustainable data mining.',
+                    angle: Math.PI * 1.05,
+                    distFactor: 0.56,
+                    size: 9,
+                    color: '#f59e0b'
+                }
+            ];
+
+            let width = 0;
+            let height = 0;
+            let activeIndex = 0;
+            let hoveredIndex = -1;
+            const mouse = { x: null, y: null, active: false };
+            let starNodes = [];
+            let ambientStars = [];
+
+            function setActiveTopic(index) {
+                activeIndex = index;
+                const t = topics[index];
+                tagEl.textContent = t.tag;
+                titleEl.textContent = t.title;
+                descEl.textContent = t.desc;
+                pills.forEach((p, idx) => p.classList.toggle('active', idx === index));
+            }
+
+            function layoutConstellation() {
+                const rect = stage.getBoundingClientRect();
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                width = rect.width;
+                height = rect.height;
+                canvas.width = width * dpr;
+                canvas.height = height * dpr;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                const cx = width * 0.5;
+                const cy = height * 0.5;
+                const rx = Math.min(width * 0.42, 260);
+                const ry = Math.min(height * 0.40, 118);
+
+                starNodes = topics.map((t) => {
+                    const bx = cx + Math.cos(t.angle) * rx * t.distFactor * 1.25;
+                    const by = cy + Math.sin(t.angle) * ry * t.distFactor * 1.3;
+                    return { ...t, bx, by, x: bx, y: by, vx: 0, vy: 0 };
+                });
+
+                ambientStars = Array.from({ length: 28 }, () => ({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    vx: (Math.random() - 0.5) * 0.22,
+                    vy: (Math.random() - 0.5) * 0.22,
+                    r: 1 + Math.random() * 1.4
+                }));
+            }
+
+            function render(time) {
+                ctx.clearRect(0, 0, width, height);
+                const cx = width * 0.5;
+                const cy = height * 0.5;
+                const t = (time || 0) * 0.0012;
+
+                // Subtle orbital reference rings (SCAI star-map aesthetic)
+                ctx.strokeStyle = 'rgba(148, 163, 184, 0.14)';
+                ctx.lineWidth = 1;
+                ctx.setLineDash([4, 6]);
+                [0.45, 0.82].forEach(scale => {
+                    ctx.beginPath();
+                    ctx.ellipse(cx, cy, Math.min(width * 0.42, 260) * scale, Math.min(height * 0.40, 118) * scale, 0, 0, Math.PI * 2);
+                    ctx.stroke();
+                });
+                ctx.setLineDash([]);
+
+                // Ambient background stars + cursor interaction
+                for (const s of ambientStars) {
+                    if (!prefersReducedMotion) {
+                        s.x += s.vx;
+                        s.y += s.vy;
+                        if (s.x < 0 || s.x > width) s.vx *= -1;
+                        if (s.y < 0 || s.y > height) s.vy *= -1;
+                    }
+                    ctx.beginPath();
+                    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(147, 197, 253, 0.28)';
+                    ctx.fill();
+                }
+
+                // Spring-physics update for main research stars
+                hoveredIndex = -1;
+                starNodes.forEach((n, idx) => {
+                    const floatX = prefersReducedMotion ? 0 : Math.cos(t + idx * 1.3) * 4;
+                    const floatY = prefersReducedMotion ? 0 : Math.sin(t * 1.1 + idx * 1.7) * 4;
+                    let tx = n.bx + floatX;
+                    let ty = n.by + floatY;
+
+                    if (mouse.active && mouse.x !== null) {
+                        const dx = n.x - mouse.x;
+                        const dy = n.y - mouse.y;
+                        const dist = Math.hypot(dx, dy);
+                        if (dist < n.size + 18) {
+                            hoveredIndex = idx;
+                        } else if (dist > 0 && dist < 130 && !prefersReducedMotion) {
+                            const push = (1 - dist / 130) * 14;
+                            tx += (dx / dist) * push;
+                            ty += (dy / dist) * push;
+                        }
+                    }
+
+                    n.vx = (n.vx + (tx - n.x) * 0.08) * 0.78;
+                    n.vy = (n.vy + (ty - n.y) * 0.08) * 0.78;
+                    n.x += n.vx;
+                    n.y += n.vy;
+                });
+
+                stage.style.cursor = hoveredIndex !== -1 ? 'pointer' : 'default';
+
+                // Draw radial arms from central hub & cross-topic links
+                for (let i = 0; i < starNodes.length; i++) {
+                    const a = starNodes[i];
+                    const isSelected = i === activeIndex || i === hoveredIndex;
+
+                    ctx.beginPath();
+                    ctx.moveTo(cx, cy);
+                    ctx.lineTo(a.x, a.y);
+                    ctx.strokeStyle = isSelected ? 'rgba(56, 189, 248, 0.75)' : 'rgba(148, 163, 184, 0.26)';
+                    ctx.lineWidth = isSelected ? 1.8 : 1;
+                    ctx.stroke();
+
+                    const b = starNodes[(i + 1) % starNodes.length];
+                    ctx.beginPath();
+                    ctx.moveTo(a.x, a.y);
+                    ctx.lineTo(b.x, b.y);
+                    ctx.strokeStyle = 'rgba(96, 165, 250, 0.16)';
+                    ctx.lineWidth = 0.9;
+                    ctx.stroke();
+
+                    if (mouse.active && mouse.x !== null) {
+                        const mDist = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+                        if (mDist < 160) {
+                            ctx.beginPath();
+                            ctx.moveTo(mouse.x, mouse.y);
+                            ctx.lineTo(a.x, a.y);
+                            ctx.strokeStyle = `rgba(147, 197, 253, ${((1 - mDist / 160) * 0.45).toFixed(3)})`;
+                            ctx.lineWidth = 1;
+                            ctx.stroke();
+                        }
+                    }
+                }
+
+                // Draw central core node
+                ctx.beginPath();
+                ctx.arc(cx, cy, 18, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(56, 189, 248, 0.14)';
+                ctx.fill();
+                ctx.beginPath();
+                ctx.arc(cx, cy, 7, 0, Math.PI * 2);
+                ctx.fillStyle = '#e2e8f0';
+                ctx.fill();
+                ctx.font = '600 10px "JetBrains Mono", monospace';
+                ctx.fillStyle = 'rgba(226, 232, 240, 0.85)';
+                ctx.textAlign = 'center';
+                ctx.fillText('APPLIED MATH + AI', cx, cy + 26);
+
+                // Draw topic stars & labels
+                starNodes.forEach((n, idx) => {
+                    const isSelected = idx === activeIndex || idx === hoveredIndex;
+                    const r = isSelected ? n.size + 2 : n.size;
+
+                    ctx.beginPath();
+                    ctx.arc(n.x, n.y, r + 7, 0, Math.PI * 2);
+                    ctx.fillStyle = isSelected ? 'rgba(56, 189, 248, 0.24)' : 'rgba(148, 163, 184, 0.08)';
+                    ctx.fill();
+
+                    ctx.beginPath();
+                    ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
+                    ctx.fillStyle = n.color;
+                    ctx.fill();
+                    ctx.lineWidth = isSelected ? 2 : 1;
+                    ctx.strokeStyle = '#ffffff';
+                    ctx.stroke();
+
+                    ctx.font = (isSelected ? '600 ' : '500 ') + '12px Inter, sans-serif';
+                    ctx.fillStyle = isSelected ? '#ffffff' : '#cbd5e1';
+                    ctx.textAlign = 'center';
+                    ctx.fillText(n.label, n.x, n.y - r - 8);
+                });
+
+                if (!prefersReducedMotion) {
+                    requestAnimationFrame(render);
+                }
+            }
+
+            stage.addEventListener('mousemove', (e) => {
+                const rect = stage.getBoundingClientRect();
+                mouse.x = e.clientX - rect.left;
+                mouse.y = e.clientY - rect.top;
+                mouse.active = true;
+            });
+
+            stage.addEventListener('mouseleave', () => {
+                mouse.active = false;
+            });
+
+            stage.addEventListener('click', () => {
+                if (hoveredIndex !== -1) {
+                    setActiveTopic(hoveredIndex);
+                }
+            });
+
+            pills.forEach(pill => {
+                pill.addEventListener('click', () => {
+                    setActiveTopic(Number(pill.getAttribute('data-node')));
+                });
+            });
+
+            window.addEventListener('resize', layoutConstellation);
+            layoutConstellation();
+            setActiveTopic(0);
+            render();
+        })();
     </script>
 </body>
 </html>
